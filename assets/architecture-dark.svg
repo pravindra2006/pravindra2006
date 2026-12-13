@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 245" width="100%" role="img" aria-label="Full-Stack Request Lifecycle &amp; Architecture">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="55%" stop-color="#101726" />
+      <stop offset="100%" stop-color="#191333" />
+    </linearGradient>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#70A5FD" fill-opacity="0.14" />
+    </pattern>
+    <clipPath id="archClip">
+      <rect x="1" y="1" width="858" height="243" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#archClip)">
+    <rect x="1" y="1" width="858" height="243" rx="14" fill="url(#archBg)" />
+    <rect x="1" y="1" width="858" height="243" fill="url(#dotGrid)" />
+  </g>
+  <rect x="1" y="1" width="858" height="243" rx="14" fill="none" stroke="#2B3548" stroke-width="1.5" />
+
+  <rect x="1" y="1" width="858" height="36" rx="14" fill="#121824" fill-opacity="0.9" clip-path="url(#archClip)" />
+  <line x1="2" y1="37" x2="858" y2="37" stroke="#232C3E" stroke-width="1" />
+
+  <circle cx="22" cy="19" r="3.8" fill="#38BDF8">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="34" y="22.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#F0F6FC" letter-spacing="0.5">
+    FULL-STACK REQUEST LIFECYCLE <tspan fill="#7C85A2">·</tspan> <tspan fill="#38BDF8">CLIENT TO PERSISTENCE PIPELINE</tspan>
+  </text>
+
+  <g transform="translate(684, 8)">
+    <rect x="0" y="0" width="156" height="20" rx="10" fill="#0F1E1A" stroke="#234E3C" stroke-width="1" />
+    <circle cx="13" cy="10" r="3" fill="#3FB950">
+      <animate attributeName="r" values="2.5;4;2.5" dur="1.5s" repeatCount="indefinite" />
+    </circle>
+    <text x="23" y="13.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#3FB950">SUB-20ms EDGE HIT</text>
+  </g>
+
+  <!-- Connection Highways -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 192 122 L 246 122" stroke="#243047" stroke-width="2.5" />
+    <path d="M 192 122 L 246 122" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.7">
+      <animate attributeName="stroke-dashoffset" values="20;0" dur="1.1s" repeatCount="indefinite" />
+    </path>
+
+    <path d="M 416 112 L 470 112" stroke="#243047" stroke-width="2.5" />
+    <path d="M 416 112 L 470 112" stroke="#70A5FD" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.7">
+      <animate attributeName="stroke-dashoffset" values="20;0" dur="1.1s" repeatCount="indefinite" />
+    </path>
+
+    <path d="M 470 138 C 450 156, 436 156, 416 138" stroke="#1B3A2E" stroke-width="2" />
+    <path d="M 470 138 C 450 156, 436 156, 416 138" stroke="#3FB950" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.8">
+      <animate attributeName="stroke-dashoffset" values="16;0" dur="1s" repeatCount="indefinite" />
+    </path>
+
+    <path d="M 640 122 L 694 122" stroke="#243047" stroke-width="2.5" />
+    <path d="M 640 122 L 694 122" stroke="#BF91F3" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.7">
+      <animate attributeName="stroke-dashoffset" values="20;0" dur="1.1s" repeatCount="indefinite" />
+    </path>
+
+    <path d="M 331 180 C 331 215, 766 215, 766 180" stroke="#2B2246" stroke-width="2" />
+    <path d="M 331 180 C 331 215, 766 215, 766 180" stroke="#BF91F3" stroke-width="1.4" stroke-dasharray="6 6" opacity="0.7">
+      <animate attributeName="stroke-dashoffset" values="24;0" dur="1.6s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Animated Packets -->
+  <circle r="3.6" fill="#38BDF8">
+    <animateMotion dur="1.4s" repeatCount="indefinite" path="M 192 122 L 246 122" />
+  </circle>
+  <circle r="3.6" fill="#70A5FD">
+    <animateMotion dur="1.4s" begin="0.35s" repeatCount="indefinite" path="M 416 112 L 470 112" />
+  </circle>
+  <circle r="3.2" fill="#3FB950">
+    <animateMotion dur="1.3s" begin="0.2s" repeatCount="indefinite" path="M 470 138 C 450 156, 436 156, 416 138" />
+  </circle>
+  <circle r="3.6" fill="#BF91F3">
+    <animateMotion dur="1.5s" begin="0.6s" repeatCount="indefinite" path="M 640 122 L 694 122" />
+  </circle>
+  <circle r="3.6" fill="#BF91F3">
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M 331 180 C 331 215, 766 215, 766 180" />
+  </circle>
+
+  <!-- Node 1: Client -->
+  <g transform="translate(22, 62)">
+    <rect x="0" y="0" width="170" height="118" rx="10" fill="#141B2B" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.3" />
+    <rect x="0" y="0" width="170" height="4" rx="2" fill="#38BDF8" />
+    <circle cx="16" cy="22" r="4" fill="#38BDF8">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="27" y="25.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#F0F6FC">CLIENT LAYER</text>
+    <text x="14" y="45" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" font-weight="600" fill="#38BDF8">React · TS · Vite</text>
+    <line x1="14" y1="54" x2="156" y2="54" stroke="#232C3E" stroke-width="1" />
+    <text x="14" y="71" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#B6C0DC">• Query state &amp; caching</text>
+    <text x="14" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#B6C0DC">• Progressive hydration</text>
+    <text x="14" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#B6C0DC">• Optimistic UI states</text>
+  </g>
+
+  <!-- Node 2: API & Auth -->
+  <g transform="translate(246, 62)">
+    <rect x="0" y="0" width="170" height="118" rx="10" fill="#141B2B" stroke="#70A5FD" stroke-opacity="0.65" stroke-width="1.3" />
+    <rect x="0" y="0" width="170" height="4" rx="2" fill="#70A5FD" />
+    <g transform="translate(17, 22)">
+      <circle cx="0" cy="0" r="6" fill="none" stroke="#70A5FD" stroke-width="1.4" stroke-dasharray="4 3">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="0" r="2.3" fill="#FBBF24" />
+    </g>
+    <text x="29" y="25.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#F0F6FC">API GATEWAY</text>
+    <text x="14" y="45" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" font-weight="600" fill="#70A5FD">Hono · Node · Workers</text>
+    <line x1="14" y1="54" x2="156" y2="54" stroke="#232C3E" stroke-width="1" />
+    <text x="14" y="71" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#B6C0DC">• RBAC &amp; OAuth2 auth</text>
+    <text x="14" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#B6C0DC">• Zod contract checks</text>
+    <text x="14" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#B6C0DC">• Rate limit &amp; security</text>
+  </g>
+
+  <!-- Node 3: Cache & Locks -->
+  <g transform="translate(470, 62)">
+    <rect x="0" y="0" width="170" height="118" rx="10" fill="#141B2B" stroke="#F87171" stroke-opacity="0.55" stroke-width="1.3" />
+    <rect x="0" y="0" width="170" height="4" rx="2" fill="#F87171" />
+    <circle cx="16" cy="22" r="4" fill="#F87171">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="27" y="25.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#F0F6FC">CACHE &amp; LOCKS</text>
+    <text x="14" y="45" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" font-weight="600" fill="#F87171">Redis · Edge Cache</text>
+    <line x1="14" y1="54" x2="156" y2="54" stroke="#232C3E" stroke-width="1" />
+    <text x="14" y="71" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#B6C0DC">• Cache-aside + jitter</text>
+    <text x="14" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#B6C0DC">• Atomic Lua locks</text>
+    <text x="14" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#B6C0DC">• Request coalescing</text>
+  </g>
+
+  <!-- Node 4: Data & Storage -->
+  <g transform="translate(694, 62)">
+    <rect x="0" y="0" width="144" height="118" rx="10" fill="#141B2B" stroke="#BF91F3" stroke-opacity="0.55" stroke-width="1.3" />
+    <rect x="0" y="0" width="144" height="4" rx="2" fill="#BF91F3" />
+    <circle cx="16" cy="22" r="4" fill="#BF91F3">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="27" y="25.5" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#F0F6FC">PERSISTENCE</text>
+    <text x="14" y="45" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" font-weight="600" fill="#BF91F3">SQL · Prisma · R2</text>
+    <line x1="14" y1="54" x2="130" y2="54" stroke="#232C3E" stroke-width="1" />
+    <text x="14" y="71" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#B6C0DC">• Relational schemas</text>
+    <text x="14" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#B6C0DC">• Signed object media</text>
+    <text x="14" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#B6C0DC">• Queues &amp; cron jobs</text>
+  </g>
+
+  <rect x="394" y="198" width="310" height="20" rx="10" fill="#16122B" stroke="#4C3575" stroke-width="1" />
+  <text x="549" y="211.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.2" font-weight="600" fill="#BF91F3">
+    ASYNC QUEUES · IDEMPOTENT WEBHOOKS · CRON
+  </text>
+</svg>
