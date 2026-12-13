@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 148" width="100%" role="img" aria-label="Pravindra Singh Shekhawat — Full-Stack Systems Architect">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="60%" stop-color="#111623" />
+      <stop offset="100%" stop-color="#1A1333" />
+    </linearGradient>
+    <radialGradient id="glowTopRight" cx="88%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#70A5FD" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#BF91F3" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#70A5FD" />
+      <stop offset="52%" stop-color="#BF91F3" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#70A5FD" />
+      <stop offset="50%" stop-color="#BF91F3" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.15" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card Container -->
+  <rect x="1" y="1" width="858" height="146" rx="14" fill="url(#bgGrad)" stroke="#30363D" stroke-width="1.5" />
+  <rect x="1" y="1" width="858" height="146" rx="14" fill="url(#glowTopRight)" />
+
+  <!-- Terminal Top Bar -->
+  <circle cx="28" cy="24" r="4.5" fill="#F87171" />
+  <circle cx="43" cy="24" r="4.5" fill="#FBBF24" />
+  <circle cx="58" cy="24" r="4.5" fill="#3FB950" />
+
+  <text x="76" y="28" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500">
+    <tspan fill="#3FB950">pravindra@arch</tspan><tspan fill="#787C99">:~$</tspan> <tspan fill="#A9B1D6">whoami --role full-stack-architect</tspan>
+  </text>
+
+  <!-- Status Pill -->
+  <rect x="666" y="13" width="168" height="22" rx="11" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <circle cx="680" cy="24" r="3.5" fill="#3FB950" />
+  <text x="690" y="28" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#E6EDF3" letter-spacing="0.4">BUILDING AT THE EDGE</text>
+
+  <!-- Gradient Name -->
+  <text x="28" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="35" font-weight="800" letter-spacing="-0.6" fill="url(#nameGrad)">
+    Pravindra Singh Shekhawat
+  </text>
+
+  <!-- Multi-Color Role & Stack Line -->
+  <text x="28" y="110" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">
+    <tspan fill="#F0F6FC">Full-Stack Systems Architect</tspan>
+    <tspan fill="#484F58">  |  </tspan>
+    <tspan fill="#70A5FD">TypeScript</tspan>
+    <tspan fill="#484F58"> · </tspan>
+    <tspan fill="#38BDF8">React 19</tspan>
+    <tspan fill="#484F58"> · </tspan>
+    <tspan fill="#BF91F3">Hono &amp; Workers</tspan>
+    <tspan fill="#484F58"> · </tspan>
+    <tspan fill="#F87171">Postgres &amp; Redis</tspan>
+  </text>
+
+  <!-- Bottom Accent Rule -->
+  <rect x="28" y="128" width="804" height="2" rx="1" fill="url(#accentLine)" />
+</svg>

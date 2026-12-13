@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- Midnight Indigo Hero Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1B27,100:2E1065&height=225&section=header&text=Pravindra%20Singh%20Shekhawat&fontSize=36&fontColor=70A5FD&fontAlignY=36&desc=Full-Stack%20Systems%20Architect%20%E2%80%A2%20Edge%20Cloud%20%26%20TypeScript%20Engineer&descAlignY=57&descColor=BF91F3" width="100%" alt="Pravindra Singh Shekhawat Banner" />
+<!-- Custom Typographic Terminal Header -->
+<img src="./assets/header.svg" width="100%" alt="Pravindra Singh Shekhawat — Full-Stack Systems Architect" />
+
+<br />
 
 <!-- Animated Role & Stack Ticker -->
 <a href="https://github.com/pravindra2006">
@@ -164,7 +166,6 @@ Comprehensive Computer Science & Systems Engineering workspace featuring working
 
 **Open to Full-Stack / Edge Systems Engineering roles, freelance architecture & high-impact collaborations.**
 
-<!-- Midnight Indigo Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,50:1A1B27,100:0D1117&height=110&section=footer" width="100%" alt="Footer Banner" />
+<sub>Engineered at the Edge • <b>Pravindra Singh Shekhawat</b> • Arch Linux / Hyprland • India</sub>
 
 </div>
