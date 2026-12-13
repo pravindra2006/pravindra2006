@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 28" width="100%" role="img" aria-label="Neon Pulse Divider">
+  <defs>
+    <linearGradient id="railGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0" />
+      <stop offset="20%" stop-color="#30363D" />
+      <stop offset="50%" stop-color="#70A5FD" stop-opacity="0.7" />
+      <stop offset="80%" stop-color="#30363D" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pulseRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#70A5FD" stop-opacity="1" />
+      <stop offset="100%" stop-color="#BF91F3" stop-opacity="0" />
+    </linearGradient>
+    <filter id="divGlow" x="-40%" y="-100%" width="180%" height="300%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base Track -->
+  <rect x="20" y="13" width="820" height="1.8" rx="0.9" fill="url(#railGrad)" />
+
+  <!-- Traveling Symmetrical Pulses -->
+  <rect x="430" y="12.2" width="80" height="3.2" rx="1.6" fill="url(#pulseRight)" filter="url(#divGlow)">
+    <animate attributeName="x" values="430;780" dur="2.6s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.9;0.9;0" dur="2.6s" keyTimes="0;0.75;1" repeatCount="indefinite" />
+  </rect>
+  <rect x="350" y="12.2" width="80" height="3.2" rx="1.6" fill="url(#pulseRight)" filter="url(#divGlow)">
+    <animate attributeName="x" values="350;0" dur="2.6s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.9;0.9;0" dur="2.6s" keyTimes="0;0.75;1" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Center Diamond Core -->
+  <g transform="translate(430, 14)">
+    <polygon points="0,-6 6,0 0,6 -6,0" fill="#0D1117" stroke="#70A5FD" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="2.2" fill="#BF91F3">
+      <animate attributeName="r" values="1.8;3;1.8" dur="2.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+  </g>
+</svg>

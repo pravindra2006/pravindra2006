@@ -1,52 +1,151 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 148" width="100%" role="img" aria-label="Pravindra Singh Shekhawat — Full-Stack Systems Architect">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 176" width="100%" role="img" aria-label="Pravindra Singh Shekhawat — Full-Stack Systems Architect">
   <defs>
+    <!-- Deep Midnight Indigo Background -->
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0D1117" />
-      <stop offset="60%" stop-color="#111623" />
-      <stop offset="100%" stop-color="#1A1333" />
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="55%" stop-color="#101626" />
+      <stop offset="100%" stop-color="#191233" />
     </linearGradient>
-    <radialGradient id="glowTopRight" cx="88%" cy="18%" r="48%">
-      <stop offset="0%" stop-color="#70A5FD" stop-opacity="0.18" />
-      <stop offset="55%" stop-color="#BF91F3" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+
+    <!-- Animated Ambient Glows -->
+    <radialGradient id="glowRight" cx="85%" cy="20%" r="52%">
+      <stop offset="0%" stop-color="#70A5FD" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#BF91F3" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0B0F17" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+
+    <radialGradient id="glowLeft" cx="15%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#70A5FD" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#0B0F17" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Animated Gradient Sweep for Hero Name -->
+    <linearGradient id="nameGrad" x1="-100%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#70A5FD" />
-      <stop offset="52%" stop-color="#BF91F3" />
-      <stop offset="100%" stop-color="#38BDF8" />
+      <stop offset="28%" stop-color="#BF91F3" />
+      <stop offset="52%" stop-color="#38BDF8" />
+      <stop offset="76%" stop-color="#E0E7FF" />
+      <stop offset="100%" stop-color="#70A5FD" />
+      <animate attributeName="x1" values="-100%;0%;100%;-100%" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;200%;300%;100%" dur="8s" repeatCount="indefinite" />
     </linearGradient>
-    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#70A5FD" />
-      <stop offset="50%" stop-color="#BF91F3" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.15" />
+
+    <!-- Neon Rail Gradient -->
+    <linearGradient id="accentRail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#70A5FD" stop-opacity="0.2" />
+      <stop offset="35%" stop-color="#70A5FD" />
+      <stop offset="65%" stop-color="#BF91F3" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.2" />
     </linearGradient>
+
+    <!-- Traveling Photon Pulse -->
+    <linearGradient id="photonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#E0F2FE" stop-opacity="1" />
+      <stop offset="100%" stop-color="#BF91F3" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Subtle Tech Grid Pattern -->
+    <pattern id="techGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#70A5FD" stroke-width="0.5" stroke-opacity="0.06" />
+      <circle cx="0" cy="0" r="1" fill="#BF91F3" fill-opacity="0.14" />
+    </pattern>
+
+    <!-- Clip inside rounded card -->
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="858" height="174" rx="14" />
+    </clipPath>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
   </defs>
 
-  <!-- Card Container -->
-  <rect x="1" y="1" width="858" height="146" rx="14" fill="url(#bgGrad)" stroke="#30363D" stroke-width="1.5" />
-  <rect x="1" y="1" width="858" height="146" rx="14" fill="url(#glowTopRight)" />
+  <!-- Card Base & Ambient Layers -->
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="858" height="174" rx="14" fill="url(#bgGrad)" />
+    <rect x="1" y="1" width="858" height="174" fill="url(#techGrid)" />
 
-  <!-- Terminal Top Bar -->
-  <circle cx="28" cy="24" r="4.5" fill="#F87171" />
-  <circle cx="43" cy="24" r="4.5" fill="#FBBF24" />
-  <circle cx="58" cy="24" r="4.5" fill="#3FB950" />
+    <!-- Breathing Ambient Orbs -->
+    <circle cx="740" cy="36" r="165" fill="url(#glowRight)">
+      <animate attributeName="r" values="155;185;155" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="740;715;740" dur="9s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="140" cy="145" r="130" fill="url(#glowLeft)">
+      <animate attributeName="r" values="120;150;120" dur="6s" repeatCount="indefinite" />
+    </circle>
 
-  <text x="76" y="28" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500">
-    <tspan fill="#3FB950">pravindra@arch</tspan><tspan fill="#787C99">:~$</tspan> <tspan fill="#A9B1D6">whoami --role full-stack-architect</tspan>
+    <!-- Decorative Animated Circuit Traces (Top-Right Background) -->
+    <g fill="none" stroke-linecap="round" opacity="0.45">
+      <path d="M 620 48 L 680 48 L 700 68 L 832 68" stroke="#30363D" stroke-width="1.2" />
+      <path d="M 650 128 L 710 128 L 728 110 L 832 110" stroke="#30363D" stroke-width="1.2" />
+      <!-- Traveling Signal Packets on Background Circuits -->
+      <circle r="2.2" fill="#38BDF8" filter="url(#softGlow)">
+        <animateMotion dur="3.4s" repeatCount="indefinite" path="M 620 48 L 680 48 L 700 68 L 832 68" />
+        <animate attributeName="opacity" values="0;1;1;0" dur="3.4s" repeatCount="indefinite" />
+      </circle>
+      <circle r="2.2" fill="#BF91F3" filter="url(#softGlow)">
+        <animateMotion dur="4.2s" begin="1s" repeatCount="indefinite" path="M 832 110 L 728 110 L 710 128 L 650 128" />
+        <animate attributeName="opacity" values="0;1;1;0" dur="4.2s" begin="1s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Subtle Vertical Scanner Sweep -->
+    <rect x="-120" y="0" width="90" height="176" fill="#70A5FD" opacity="0.03">
+      <animate attributeName="x" values="-120;960" dur="6.5s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Card Border -->
+  <rect x="1" y="1" width="858" height="174" rx="14" fill="none" stroke="#30363D" stroke-width="1.5" />
+
+  <!-- Terminal Header Chrome -->
+  <rect x="1" y="1" width="858" height="42" rx="14" fill="#121824" fill-opacity="0.72" clip-path="url(#cardClip)" />
+  <line x1="2" y1="43" x2="858" y2="43" stroke="#262E3D" stroke-width="1" />
+
+  <!-- Window Control Dots -->
+  <circle cx="28" cy="22" r="5" fill="#F87171">
+    <animate attributeName="opacity" values="0.85;1;0.85" dur="2.6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="46" cy="22" r="5" fill="#FBBF24">
+    <animate attributeName="opacity" values="0.85;1;0.85" dur="2.6s" begin="0.4s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="64" cy="22" r="5" fill="#3FB950">
+    <animate attributeName="opacity" values="0.85;1;0.85" dur="2.6s" begin="0.8s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Terminal Prompt + Blinking Cursor -->
+  <text x="86" y="26" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500">
+    <tspan fill="#3FB950">pravindra@arch</tspan><tspan fill="#787C99">:~$</tspan> <tspan fill="#C9D1D9">whoami --role full-stack-architect</tspan>
   </text>
+  <rect x="480" y="15" width="7.5" height="14" rx="1.5" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;1;0;0" dur="1.05s" keyTimes="0;0.48;0.5;0.98" repeatCount="indefinite" />
+  </rect>
 
-  <!-- Status Pill -->
-  <rect x="666" y="13" width="168" height="22" rx="11" fill="#161B22" stroke="#30363D" stroke-width="1" />
-  <circle cx="680" cy="24" r="3.5" fill="#3FB950" />
-  <text x="690" y="28" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" fill="#E6EDF3" letter-spacing="0.4">BUILDING AT THE EDGE</text>
+  <!-- Live Status Pill with Expanding Radar Ring -->
+  <g transform="translate(658, 10)">
+    <rect x="0" y="0" width="176" height="24" rx="12" fill="#111927" stroke="#2D3748" stroke-width="1" />
+    <!-- Expanding Sonar Ring -->
+    <circle cx="16" cy="12" r="3.5" fill="none" stroke="#3FB950" stroke-width="1.4">
+      <animate attributeName="r" values="3.5;9" dur="1.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="16" cy="12" r="3.6" fill="#3FB950" filter="url(#softGlow)" />
+    <text x="27" y="15.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#E6EDF3" letter-spacing="0.5">BUILDING AT THE EDGE</text>
+  </g>
 
-  <!-- Gradient Name -->
-  <text x="28" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="35" font-weight="800" letter-spacing="-0.6" fill="url(#nameGrad)">
+  <!-- Main Animated Gradient Name -->
+  <text x="28" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="37" font-weight="800" letter-spacing="-0.6" fill="url(#nameGrad)">
     Pravindra Singh Shekhawat
   </text>
 
-  <!-- Multi-Color Role & Stack Line -->
-  <text x="28" y="110" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">
+  <!-- Role & Core Stack Line -->
+  <text x="28" y="128" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.8" font-weight="600">
     <tspan fill="#F0F6FC">Full-Stack Systems Architect</tspan>
     <tspan fill="#484F58">  |  </tspan>
     <tspan fill="#70A5FD">TypeScript</tspan>
@@ -58,6 +157,31 @@
     <tspan fill="#F87171">Postgres &amp; Redis</tspan>
   </text>
 
-  <!-- Bottom Accent Rule -->
-  <rect x="28" y="128" width="804" height="2" rx="1" fill="url(#accentLine)" />
+  <!-- Live Telemetry Equalizer Bars (Bottom Right) -->
+  <g transform="translate(748, 110)">
+    <text x="0" y="18" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#787C99" letter-spacing="0.4">EDGE</text>
+    <rect x="34" y="10" width="3.5" height="10" rx="1.5" fill="#70A5FD">
+      <animate attributeName="height" values="4;15;6;13;4" dur="1.4s" repeatCount="indefinite" />
+      <animate attributeName="y" values="16;5;14;7;16" dur="1.4s" repeatCount="indefinite" />
+    </rect>
+    <rect x="41" y="6" width="3.5" height="14" rx="1.5" fill="#38BDF8">
+      <animate attributeName="height" values="12;5;16;7;12" dur="1.15s" repeatCount="indefinite" />
+      <animate attributeName="y" values="8;15;4;13;8" dur="1.15s" repeatCount="indefinite" />
+    </rect>
+    <rect x="48" y="8" width="3.5" height="12" rx="1.5" fill="#BF91F3">
+      <animate attributeName="height" values="6;16;5;14;6" dur="1.6s" repeatCount="indefinite" />
+      <animate attributeName="y" values="14;4;15;6;14" dur="1.6s" repeatCount="indefinite" />
+    </rect>
+    <rect x="55" y="11" width="3.5" height="9" rx="1.5" fill="#3FB950">
+      <animate attributeName="height" values="14;6;12;4;14" dur="1.3s" repeatCount="indefinite" />
+      <animate attributeName="y" values="6;14;8;16;6" dur="1.3s" repeatCount="indefinite" />
+    </rect>
+    <text x="65" y="18" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#3FB950">99.9%</text>
+  </g>
+
+  <!-- Bottom Neon Track & Traveling Photon Pulse -->
+  <rect x="28" y="152" width="804" height="2.5" rx="1.25" fill="url(#accentRail)" />
+  <rect x="28" y="151.2" width="110" height="4" rx="2" fill="url(#photonGrad)" filter="url(#softGlow)">
+    <animate attributeName="x" values="28;722;28" dur="4.6s" repeatCount="indefinite" />
+  </rect>
 </svg>

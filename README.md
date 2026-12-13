@@ -1,13 +1,13 @@
 <div align="center">
 
-<!-- Custom Typographic Terminal Header -->
+<!-- Animated Cyber-Terminal Hero Header -->
 <img src="./assets/header.svg" width="100%" alt="Pravindra Singh Shekhawat — Full-Stack Systems Architect" />
 
 <br />
 
 <!-- Animated Role & Stack Ticker -->
 <a href="https://github.com/pravindra2006">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=760&lines=Full-Stack+Edge+Architect+%E2%80%A2+Hono+%2B+Cloudflare+Workers+%2B+React+19;Distributed+Caching+%26+Data+%E2%80%A2+Neon+Postgres%2C+D1%2C+Prisma+%26+Redis;Type-Safe+Monorepos+%E2%80%A2+Turborepo%2C+Bun%2C+pnpm+%26+Zod+Contracts;Linux+Systems+%26+CS+Core+%E2%80%A2+Arch%2FHyprland%2C+QML+%26+Algorithms" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=70A5FD&center=true&vCenter=true&width=780&lines=Full-Stack+Edge+Architect+%E2%80%A2+Hono+%2B+Cloudflare+Workers+%2B+React+19;Distributed+Caching+%26+Data+%E2%80%A2+Neon+Postgres%2C+D1%2C+Prisma+%26+Redis;Type-Safe+Monorepos+%E2%80%A2+Turborepo%2C+Bun%2C+pnpm+%26+Zod+Contracts;Linux+Systems+%26+CS+Core+%E2%80%A2+Arch%2FHyprland%2C+QML+%26+Algorithms" alt="Typing SVG" />
 </a>
 
 <br />
@@ -23,11 +23,19 @@
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider-pulse.svg" width="100%" alt="" />
+</p>
 
-### Engineering Profile
+### ⚡ Engineering Profile & Live Edge Topology
 
 I architect **production-grade, edge-native full-stack platforms** end-to-end — from sub-millisecond **Cloudflare Workers + Hono** APIs, fail-closed **Better Auth RBAC**, and idempotent **Razorpay** payment pipelines to multi-portal **React 19** SPAs, visual CMS engines, and **Redis-backed distributed caching**.
+
+<div align="center">
+  <img src="./assets/architecture-flow.svg" width="100%" alt="Edge Systems Architecture — Animated Request & Caching Pipeline" />
+</div>
+
+<br />
 
 <table>
   <tr>
@@ -50,9 +58,11 @@ I architect **production-grade, edge-native full-stack platforms** end-to-end �
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="./assets/divider-pulse.svg" width="100%" alt="" />
+</p>
 
-### Flagship Engineering Projects
+### 🚀 Flagship Engineering Projects
 
 #### 1. 🛍️ [STC](https://github.com/pravindra2006/STC-PROJECT) — *Enterprise Edge Commerce & Visual CMS Engine*
 > **Scale:** `44 Prisma Models` • `337+ TypeScript/TSX Modules` • `Turborepo + Bun Monorepo`
@@ -123,11 +133,17 @@ Comprehensive Computer Science & Systems Engineering workspace featuring working
 - **PyNetStack & SmartCampusSystem:** Interactive Python network protocol simulator + web visualizer (OSI/TCP-IP, CRC, ARQ, CSMA/CD, IPv4/CIDR/VLSM) alongside a full OOP/JCF/JDBC/Swing Java campus system.
 - **Algorithms & Low-Level Compute:** Backtracking, LC Branch & Bound (`0/1 Knapsack`, `TSP`), NP-Completeness reduction verifiers, and an **8085/8086** assembly & Python toolkit (`8255 PPI`, `8254 PIT`, `8259A PIC`, `8237A DMA`).
 
----
+<p align="center">
+  <img src="./assets/divider-pulse.svg" width="100%" alt="" />
+</p>
 
-### Full-Stack Technical Arsenal
+### 🛠️ Full-Stack Technical Arsenal
 
 <div align="center">
+
+<img src="./assets/tech-matrix.svg" width="100%" alt="Engineering Stack & Systems Telemetry Matrix" />
+
+<br />
 
 | Domain | Technologies |
 | :--- | :--- |
@@ -139,11 +155,17 @@ Comprehensive Computer Science & Systems Engineering workspace featuring working
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/divider-pulse.svg" width="100%" alt="" />
+</p>
 
-### GitHub Analytics & Engineering Consistency
+### 📈 GitHub Analytics & Engineering Momentum
 
 <div align="center">
+
+<img src="./assets/commit-skyline.svg" width="100%" alt="Contribution Activity Skyline & Language DNA" />
+
+<br /><br />
 
 <a href="https://github.com/pravindra2006">
   <img src="https://streak-stats.demolab.com?user=pravindra2006&background=0D1117&border=30363D&stroke=30363D&ring=70A5FD&fire=BF91F3&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=70A5FD&sideLabels=A9B1D6&dates=787C99&border_radius=10" alt="GitHub Streak" />
@@ -158,14 +180,9 @@ Comprehensive Computer Science & Systems Engineering workspace featuring working
   <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pravindra2006&layout=compact&langs_count=8&bg_color=0D1117&border_color=30363D&title_color=70A5FD&text_color=A9B1D6&border_radius=10" alt="Top Languages" />
 </a>
 
-</div>
+<br /><br />
 
----
-
-<div align="center">
-
-**Open to Full-Stack / Edge Systems Engineering roles, freelance architecture & high-impact collaborations.**
-
-<sub>Engineered at the Edge • <b>Pravindra Singh Shekhawat</b> • Arch Linux / Hyprland • India</sub>
+<!-- Animated Wave Footer -->
+<img src="./assets/footer.svg" width="100%" alt="Engineered at the Edge — Pravindra Singh Shekhawat" />
 
 </div>
