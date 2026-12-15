@@ -52,75 +52,6 @@ I build web products end to end — schema, API, auth, caching, UI, and deploy. 
   </picture>
 </p>
 
-### Architecture
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
-    <img src="./assets/architecture-dark.svg" width="100%" alt="Full-Stack Request Lifecycle & Architecture" />
-  </picture>
-</div>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" width="100%" alt="" />
-  </picture>
-</p>
-
-### Selected Work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/pravindra2006/STC-PROJECT">STC — E-Commerce &amp; Visual CMS</a></h4>
-      <ul>
-        <li>Type-safe <b>React 19 + Hono + Postgres (Prisma)</b> monorepo on Cloudflare Workers with dynamic catalog, media compression &amp; admin studio.</li>
-        <li>Two-tier <b>Upstash Redis</b> caching with TTL jitter, single-flight coalescing &amp; atomic Lua locks.</li>
-        <li>Batched section hydration, Brotli/Gzip compression, Resend mail &amp; Sentry observability.</li>
-      </ul>
-      <p><code>TypeScript</code> · <code>React 19</code> · <code>Hono</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>Bun</code> · <code>Turborepo</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/pravindra2006/Client-project">Client Suite — Multi-Portal B2B Platform</a></h4>
-      <ul>
-        <li>Unified 3-portal system (storefront, vendor directory &amp; CMS admin) backed by <b>Cloudflare D1 &amp; R2</b>.</li>
-        <li><b>Razorpay</b> checkout with HMAC signature checks, webhook deduplication &amp; scheduled cron reconciliation.</li>
-        <li><b>Better Auth + OAuth2 RBAC</b>, Turnstile, CSP headers &amp; automated <b>Vitest + Playwright</b> test gates.</li>
-      </ul>
-      <p><code>TypeScript</code> · <code>React 19</code> · <code>Prisma</code> · <code>D1 / R2</code> · <code>Razorpay</code> · <code>Vitest</code> · <code>Playwright</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/pravindra2006/laptop-customization">Omarchy Liquid Glass &amp; Linux Tooling</a></h4>
-      <ul>
-        <li>Custom <b>Qt Quick (QML)</b> Wayland shell components &amp; Hyprland desktop workflows for Arch Linux.</li>
-        <li>Hardware fan curves, GPU/refresh-rate switching &amp; PipeWire tuning scripts with dry-run checks.</li>
-      </ul>
-      <p><code>QML</code> · <code>Python</code> · <code>Lua</code> · <code>Bash</code> · <code>Arch Linux</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/pravindra2006/btech-cse-daily-learning">Systems, Networking &amp; CS Lab</a></h4>
-      <ul>
-        <li><b>PyNetStack</b> — interactive OSI/TCP-IP, CRC, ARQ &amp; CIDR/VLSM network simulator alongside Java OOP/JDBC apps.</li>
-        <li>Backtracking, branch-and-bound optimization &amp; 8085/8086 assembly exercises.</li>
-      </ul>
-      <p><code>Python</code> · <code>Java</code> · <code>Networking</code> · <code>Algorithms</code> · <code>Assembly</code></p>
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" width="100%" alt="" />
-  </picture>
-</p>
-
 ### GitHub Activity
 
 <div align="center">
@@ -129,17 +60,7 @@ I build web products end to end — schema, API, auth, caching, UI, and deploy. 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=pravindra2006&background=1B1E22&border=4A4F56&stroke=3A4049&ring=D4D9DF&fire=7DD3FC&currStreakNum=F8FAFC&sideNums=E2E8F0&currStreakLabel=D4D9DF&sideLabels=9CA3AF&dates=6F757E&border_radius=12" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=pravindra2006&background=F8FAFC&border=CBD5E1&stroke=CBD5E1&ring=334155&fire=0284C7&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=1E293B&sideLabels=475569&dates=64748B&border_radius=12" />
-    <img src="https://streak-stats.demolab.com?user=pravindra2006&background=1B1E22&border=4A4F56&stroke=3A4049&ring=D4D9DF&fire=7DD3FC&currStreakNum=F8FAFC&sideNums=E2E8F0&currStreakLabel=D4D9DF&sideLabels=9CA3AF&dates=6F757E&border_radius=12" alt="GitHub Streak" />
-  </picture>
-</a>
-
-<br />
-
-<a href="https://github.com/pravindra2006">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=pravindra2006&show_icons=true&count_private=true&include_all_commits=true&bg_color=1B1E22&border_color=4A4F56&title_color=E2E8F0&icon_color=9CA3AF&text_color=CBD5E1&ring_color=D4D9DF&border_radius=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=pravindra2006&show_icons=true&count_private=true&include_all_commits=true&bg_color=F8FAFC&border_color=CBD5E1&title_color=0F172A&icon_color=475569&text_color=334155&ring_color=334155&border_radius=12" />
-    <img height="185" src="https://github-readme-stats.vercel.app/api?username=pravindra2006&show_icons=true&count_private=true&include_all_commits=true&bg_color=1B1E22&border_color=4A4F56&title_color=E2E8F0&icon_color=9CA3AF&text_color=CBD5E1&ring_color=D4D9DF&border_radius=12" alt="GitHub Stats" />
+    <img height="185" src="https://streak-stats.demolab.com?user=pravindra2006&background=1B1E22&border=4A4F56&stroke=3A4049&ring=D4D9DF&fire=7DD3FC&currStreakNum=F8FAFC&sideNums=E2E8F0&currStreakLabel=D4D9DF&sideLabels=9CA3AF&dates=6F757E&border_radius=12" alt="GitHub Streak" />
   </picture>
 </a>
 <a href="https://github.com/pravindra2006">
